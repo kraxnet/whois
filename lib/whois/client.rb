@@ -1,9 +1,11 @@
+# frozen_string_literal: true
+
 #--
 # Ruby Whois
 #
 # An intelligent pure Ruby WHOIS client and parser.
 #
-# Copyright (c) 2009-2015 Simone Carletti <weppos@weppos.net>
+# Copyright (c) 2009-2022 Simone Carletti <weppos@weppos.net>
 #++
 
 
@@ -88,7 +90,7 @@ module Whois
     #
     def lookup(object)
       string = object.to_s.downcase
-      Timeout::timeout(timeout) do
+      Timeout.timeout(timeout) do
         @server = Server.guess(string)
         @server.configure(settings)
         @server.lookup(string)

@@ -1,18 +1,13 @@
+# frozen_string_literal: true
+
 #--
 # Ruby Whois
 #
 # An intelligent pure Ruby WHOIS client and parser.
 #
-# Copyright (c) 2009-2015 Simone Carletti <weppos@weppos.net>
+# Copyright (c) 2009-2022 Simone Carletti <weppos@weppos.net>
 #++
 
-
-require 'active_support/core_ext/array/extract_options'
-require 'active_support/core_ext/array/wrap'
-require 'active_support/core_ext/class/attribute'
-require 'active_support/core_ext/kernel/singleton_class'
-require 'active_support/core_ext/object/blank'
-require 'active_support/core_ext/time/calculations'
 
 require 'whois/version'
 require 'whois/errors'
@@ -42,85 +37,44 @@ module Whois
       Client.new.lookup(object)
     end
 
-    alias_method :whois, :lookup
+    alias whois lookup
 
-    def query(object)
-      deprecate("Whois.query is now Whois.lookup")
-      lookup(object)
-    end
 
-    # Checks whether the object represented by <tt>object</tt> is available.
-    #
-    # Warning: this method is only available if a Whois parser exists
-    # for the top level domain of <tt>object</tt>.
-    # If no parser exists for <tt>object</tt>, you'll receive a
-    # warning message and the method will return <tt>nil</tt>.
-    # This is a technical limitation. Browse the lib/whois/record/parsers
-    # folder to view all available parsers.
-    #
-    # @param  [String] object The string to be sent as query parameter.
-    #         It is intended to be a domain name, otherwise this method
-    #         may return unexpected responses.
-    # @return [Boolean]
-    #
-    # @example
-    #   Whois.available?("google.com")
-    #   # => false
-    #
-    # @example
-    #   Whois.available?("google-is-not-available-try-again-later.com")
-    #   # => true
-    #
+    # @deprecated
     def available?(object)
-      result = lookup(object).available?
+      unless defined? Whois::Parser
+        warn("Whois.available? requires the gem `whois-parser`")
+        return
+      end
+
+      deprecate(%{Whois.available? is deprecated. Call Whois.whois("#{object}").parser.available?})
+
+      result = lookup(object).parser.available?
       if result.nil?
-        warn  "This method is not supported for this kind of object.\n" +
+        warn  "This method is not supported for this kind of object.\n" \
               "Use Whois.lookup('#{object}') instead."
       end
       result
     end
 
-    # Checks whether the object represented by <tt>object</tt> is registered.
-    #
-    # Warning: this method is only available if a Whois parser exists
-    # for the top level domain of <tt>object</tt>.
-    # If no parser exists for <tt>object</tt>, you'll receive a warning message
-    # and the method will return <tt>nil</tt>.
-    # This is a technical limitation. Browse the lib/whois/record/parsers folder
-    # to view all available parsers.
-    #
-    # @param  [String] object The string to be sent as query parameter.
-    #         It is intended to be a domain name, otherwise this method
-    #         may return unexpected responses.
-    # @return [Boolean]
-    #
-    # @example
-    #   Whois.registered?("google.com")
-    #   # => true
-    #
-    # @example
-    #   Whois.registered?("google-is-not-available-try-again-later.com")
-    #   # => false
-    #
+    # @deprecated
     def registered?(object)
-      result = lookup(object).registered?
+      unless defined? Whois::Parser
+        warn("Whois.registered? requires the gem `whois-parser`")
+        return
+      end
+
+      deprecate(%{Whois.registered? is deprecated. Call Whois.whois("#{object}").parser.registered?})
+
+      result = lookup(object).parser.registered?
       if result.nil?
-        warn  "This method is not supported for this kind of object.\n" +
+        warn  "This method is not supported for this kind of object.\n" \
               "Use Whois.lookup('#{object}') instead."
       end
       result
     end
 
-
-    # Echoes a deprecation warning message.
-    #
-    # @param  [String] message The message to display.
-    # @return [void]
-    #
-    # @api private
-    # @private
     def deprecate(message = nil, callstack = caller)
-      message ||= "You are using deprecated behavior which will be removed from the next major or minor release."
       # warn("DEPRECATION WARNING: #{message} #{deprecation_caller_message(callstack)}")
       warn("DEPRECATION WARNING: #{message}")
     end
@@ -135,12 +89,13 @@ module Whois
     # @api private
     # @private
     def bug!(error, message)
-      raise error, message.dup        <<
-        " Please report the issue at" <<
-        " http://github.com/weppos/whois/issues"
+      raise error, message.dup <<
+                   " Please report the issue at" \
+                   " http://github.com/weppos/whois/issues"
     end
 
-  private
+
+    private
 
     def deprecation_caller_message(callstack)
       file, line, method = extract_callstack(callstack)
@@ -154,10 +109,10 @@ module Whois
     end
 
     def extract_callstack(callstack)
-      gem_root = File.expand_path("../../../", __FILE__) + "/"
+      gem_root = "#{File.expand_path('../..', __dir__)}/"
       offending_line = callstack.find { |line| !line.start_with?(gem_root) } || callstack.first
       if offending_line
-        if md = offending_line.match(/^(.+?):(\d+)(?::in `(.*?)')?/)
+        if (md = offending_line.match(/^(.+?):(\d+)(?::in `(.*?)')?/))
           md.captures
         else
           offending_line

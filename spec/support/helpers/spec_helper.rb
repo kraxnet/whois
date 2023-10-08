@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 module RSpecSupportSpecHelpers
 
   def fixture(*names)
@@ -16,13 +18,12 @@ module RSpecSupportSpecHelpers
   end
 
   def definitions_setup
-    @_definitions = Whois::Server.definitions
-    Whois::Server.send :class_variable_set, :@@definitions,
-      { :tld => [], :ipv4 => [], :ipv6 => [], :asn16 => [], :asn32 => [] }
+    @_definitions = Whois::Server.send :instance_variable_get, :@definitions
+    Whois::Server.clear_definitions
   end
 
   def definitions_teardown
-    Whois::Server.send :class_variable_set, :@@definitions, @_definitions
+    Whois::Server.send :instance_variable_set, :@definitions, @_definitions
   end
 
 end

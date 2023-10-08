@@ -1,25 +1,15 @@
+# frozen_string_literal: true
+
 #--
 # Ruby Whois
 #
 # An intelligent pure Ruby WHOIS client and parser.
 #
-# Copyright (c) 2009-2015 Simone Carletti <weppos@weppos.net>
+# Copyright (c) 2009-2022 Simone Carletti <weppos@weppos.net>
 #++
 
 
 module Whois
-
-  # Holds information about library version.
-  module Version
-    MAJOR = 3
-    MINOR = 6
-    PATCH = 5
-    BUILD = nil
-
-    STRING = [MAJOR, MINOR, PATCH, BUILD].compact.join(".")
-  end
-
   # The current library version.
-  VERSION = Version::STRING
-
+  VERSION = "5.1.0"
 end

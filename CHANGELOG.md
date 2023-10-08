@@ -1,7 +1,142 @@
 # Changelog
 
+This project uses [Semantic Versioning 2.0.0](http://semver.org/).
 
-#### Release 3.6.5
+
+## main
+
+### Changed
+
+- SERVER: Updated .UNO (GH-648)
+
+
+## Release 5.1.0
+
+### Changed
+
+- SERVER: Deleted .VISTAPRINT, .XN--ESTV75G
+- CHANGED: Eager load all adapters (GH-644). Thanks @casperisfine @byroot
+
+
+## Release 5.0.2
+
+### Changed
+
+- SERVER: Update 43.0.0.0/8 allocation (GH-615). Thanks @taketo1113
+- SERVER: Deleted .LIAISON, .MOVISTAR, .TELEFONICA, .BNL, .CARTIER, .EVERBANK, .LADBROKES, .PIAGET, .STARHUB, .MOPAR, .MOBILY, .ISELECT, .XN--MGBB9FBPOB, .DODGE, .WARMAN, .DUNS, .LANCOME, .CHRYSLER, .SRT, .UCONNECT
+- SERVER: Update .STREAM
+
+
+## Release 5.0.1
+
+### Changed
+
+- Use `String#match?` rather than `#=~` to improve performance (GH-589). Thanks @casperisfine @byroot
+- Empty Hash allocation optimization (GH-588). Thanks @casperisfine @byroot
+
+
+## Release 5.0.0
+
+## Changed
+
+- Update Amazon Registry whois hosts
+- Minimum Ruby version 2.4
+
+## Fixed
+
+- Fixed issue that prevented to query .CAT domains (GH-583).
+
+
+## Release 4.1.0
+
+- SERVER: Added .SS
+- SERVER: Update .ALLFINANZ, .CAM, .DVAG, .FRESENIUS, .POHL, .TUI, .XN--VERMGENSBERATER-CTB, .XN--VERMGENSBERATUNG-PWB, .ZUERICH, .BMW, .MINI, .BABY, .DESI, .SAARLAND, .ECO
+- SERVER: Deleted .DOHA
+
+- CHANGED: Reduce string allocations and retentions (GH-437). Thanks @casperisfine @byroot
+
+
+## Release 4.0.8
+
+- SERVER: Deleted .XPERIA, .TELECITY, .VISTA, .JLC, .PANERAI, .GOODHANDS, .STATOIL, .ACTIVE, .BLANCO, .EPOST, .SPIEGEL, .ZIPPO
+- SERVER: Updated .SHOP, .NAGOYA, .OKINAWA, .RYUKYU, .TOKYO, .YOKOHAMA, .ORGANIC, .XN--MGBAB2BD, .MW, .IN, .XN--2SCRJ9C, .XN--3HCRJ9C, .XN--45BR5CYL, .XN--45BRJ9C, .XN--FPCRJ9C3D, .XN--GECRJ9C, .XN--H2BREG3EVE, .XN--H2BRJ9C, .XN--H2BRJ9C8C, .XN--MGBBH1A, .XN--MGBBH1A71E, .XN--MGBGU82A, .XN--RVC1E0AM3E, .XN--S9BRJ9C, .XN--XKC2DL3A5EE0H, .COUNTRY
+- SERVER: Added .XN--MGBAH1A3HJKRD
+
+
+## Release 4.0.7
+
+- SERVER: Added .CHARITY, .INC
+- SERVER: Updated .COLOGNE, .KOELN, .IE, .AU
+- SERVER: Deleted .IWC
+
+
+## Release 4.0.6
+
+- SERVER: Added .SPORT, .LLC, .FM (GH-568)
+- SERVER: Updated .MUSEUM, .MR, .PR, .AI, .SMART, .BAIDU, .GE, several newGTLDs
+- SERVER: Deleted .HTC
+
+
+## Release 4.0.5
+
+- SERVER: Updated .ALIBABA, .ALIPAY, .HDFC, .SINA, .WEIBO, .XN--9KRT00A, .XN--JLQ61U9W7B
+- SERVER: Deleted .MCD, .MCDONALDS, .PAMPEREDCHEF, .MONTBLANK, .CHLOE
+
+
+## Release 4.0.4
+
+- SERVER: Added .MERCKMSD
+- SERVER: Updated .KOSHER, .LDS, .BESTBUY, .DUNLOP, .GOODYEAR, .TVS, .BNL, .HOMEDEPOT, .HUGHES, .IVECO, .LAMER, .LATINO, .LOCKER, .METLIFE, .MOBILE, .NEWHOLLAND, .OLLO, .ORIGINS, .OTT, .PHONE, .PNC, .SBI, .SCHOLARSHIPS, .SLING, .STATEBANK, .THD, .UPS, .WOLTERSKLUWER, .XN--NQV7FS00EMA, .DELTA, .STAR, .ALLY, .BCG, .BLOCKBUSTER, .CASE, .CASEIH, .CLINIQUE, .CRUISE, .CYOU, .DATA, .DISH, .DOT, .DTV, .FEDEX, .FERRARI, .GALLUP, .HELSINKI, .ICBC, .MASERATI, .MCKINSEY, .MONSTER, .MORMON, .XN, .XN
+
+
+## Release 4.0.3
+
+- FIXED: Updated Verisign adapter to properly detect the new label for referral servers (GH-559)
+
+
+## Release 4.0.2
+
+- SERVER: Added .AFRICA, .XN--MGBAI9AZGQP6J, .FUN, .RMIT, .HOSPITAL, .BOSTON, .DATA, .MOBILE, .PHONE, .HAIR, .LADBROKES, .CATHOLIC, .XN--80AQECDR1A, .XN--MGBI4ECEXP, .XN--TIQ49XQYJ, .RUGBY, .HOTELS, .GROCERY, .XN--MGBAAKC7DVF, .MAP, .PHD, .SEARCH, .XN--2SCRJ9C, .XN--45BR5CYL, .XN--H2BREG3EVE, .XN--H2BRJ9C8C, .XN--MGBBH1A, .XN--MGBGU82A, .XN--RVC1E0AM3E, .ETISALAT
+- SERVER: Updated .LINK (GH-543), .AR, .MQ, .ARCHI, .BIO, .SKY, .GF, .KG, .STORAGE, .BIBLE
+- SERVER: Deleted .IINET, .MUTUELLE, .FLSMIDTH, .MTPC
+
+
+## Release 4.0.1
+
+- SERVER: Added .FREE, .HK.COM, .HK.ORG, .LTD.HK, .INC.HK, .BOX, .CRUISE, .FOOD, .JIO, .MOTO, .RELIANCE, .RIL
+- SERVER: Updated .ONLINE, .SITE, .STC, .STCGROUP
+
+
+## Release 4.0.0
+
+The WHOIS parsers are no longer part of this repository, and they have been extracted into a separate repository at https://github.com/weppos/whois-parser.
+
+The `whois` library is now simply a WHOIS client. If you want to use the parsing features, install the `whois-ruby` gem (that already defines `whois` as a dependency).
+
+**final**
+
+- SERVER: Added .LIPSY, .NEXT, .NEXTDIRECT, .OLAYAN, .WARMAN, .XN--MGBA8C0BBN0A, .TDK, .DTV, .LOCKER, .OLLO, .OTT, .CAM, .LEGO, .ORIENTEXPRESS, .FEDEX, .FARMERS, .TIAA, .BESTBUY, .LPL, .LPLFINANCIAL, .DHL, .GAMES, .HISAMITSU, .PIONEER, .ZAPPOS, .AUDIBLE, .CHINTAI, .DEAL, .EPOST, .FIRE, .IMDB, .KINDLE, .NOW, .PRIME, .SAVE, .SILK, .TDK, .AIRBUS, .ALSTOM, .DUNLOP, .DUPONT, .ERICSSON, .GOODYEAR, .KOSHER, .ABLE, .ANZ, .BLANCO, .ITV, .SHOPPING, .ART, .COOKINGCHANNEL, .FOODNETWORK, .FRONTDOOR, .HGTV, .NFL, .POLITIE, .TRAVELCHANNEL, .WOODSIDE, .MIT, .NIKE, .SES, .INTUIT, .MACYS, .MINT, .CBRE, .SHANGRILA, .XN--5SU34J936BGSG, .XN--90AE, .ZIPPO, .AMERICANFAMILY, .HONEYWELL, .COMCAST, .FUJITSU, .GODADDY, .MITSUBISHI, .XFINITY, .AFAMILYCOMPANY, .LILLY, .MCKINSEY, .ECO, .VANGUARD, .MONSTER, .DIY, .ASDA, .HBO, .UNO, .FIDO, .ROGERS, .DDS, .VOLVO, .LEFRAK, .GOODHANDS, .ALLSTATE, .OBSERVER, .BASKETBALL, .BBT, .BEAUTY, .FUJIXEROX, .HOMEGOODS, .HOMEGOODS, .HOMESENSE, .PFIZER, .STAPLES, .TJMAXX, .TJX, .TKMAXX, .VIVO, .WINNERS, .MARSHALLS, .LANCOME, .LUNDBECK, .NATIONWIDE, .ONYOURSIDE, .PANASONIC, .SMART, .DOCTOR, .DUCK, .IEEE, .OFF, .RAID, .RIGHTATHOME, .SCJOHNSON, .SWIFTCOVER, .AMFAM, .BOOKING, .CITADEL, .DUNS, .MSD, .CITI, .HYATT, .ATHLETA, .BANANAREPUBLIC, .CALVINKLEIN, .INTEL, .DISCOVER, .NBA, .OLDNAVY, .QVC, .GAP, .PRAMERICA, .LOFT, .TARGET, .PRU, .PRUDENTIAL, .BANAMEX, .ESURANCE, .CHRYSLER, .SRT, .UCONNECT, .JEEP, .ALFAROMEO, .MASERATI, .BLOCKBUSTER, .FERRARI, .LANCIA, .LATINO, .MOPAR, .SHOWTIME, .FIAT, .ABARTH, .CBS, .DODGE, .ABC, .GLADE, .VISA, .BOFA, .JUNIPER, .FIDELITY, AMERICANEXPRESS, AMEX, MCD, BASEBALL, MCDONALDS, PAY, HOT, SECURE, XN, WOW, OPEN, CAPITALONE, DISH, HUGHES, SLING, AIGO, HDFC, DVR, CASE, CASEIH, IVECO, NEWHOLLAND, XN, AUSPOST, GEORGE, NAB, SAMSCLUB, UBANK, WALMART, RADIO, AOL, .ABB, .SENER, .FERRERO, .gmoregistry, .PLAYSTATION, .CITIC, .DELTA, .IST, .ISTANBUL, .METLIFE, .NOWTV, .ORIGINS, .PCCW, .RICHARDLI, .PNC, .IKANO, .MUTUELLE, .LADBROKES, .TIAA, .UBS, .XN--11B4C3D, .XN--CZR694B, .XN--FZYS8D69UVGM
+- SERVER: Updated .CASA, .MEET, .WORK, .SURF, .XN--54B7FTA0CC, .CO.ZA [thanks @ranaldobowker], .MOBI
+
+- CHANGED: Definitions are now private and you cannot access/modify the internal representation directly. Instead, use the accessor methods.
+- CHANGED: Definitions internal representation changed to be indexed. This change drastically improved the lookup performances for domains, as well fixing the bug GH-536 where the order of the definitions were relevant. 
+
+**beta-2**
+
+- SERVER: Added .ALLY, .AWS, .ANQUAN, .JCP, .NISSAY, .SHOUJI, .SINA, .XIHUAN, .YUN, .HTC, .PROGRESSIVE, .MLS, .BABY, JNJ, .FTR, .XN--4TZM5G, .EXTRASPACE, .BAREFOOT, .GALLO, .SHAW, .STREAM, .TALK, .XN--FCT429K, .XN--FCT429K, .YOU, .KPMG, .MUTUAL, .ABBVIE, .ABUDHABI, .NORTHWESTERNMUTUAL, .VIG, .WEIBO, .XN--9KRT00A, .XN--MGBCA7DZDO, .AGAKHAN, .AKDN, .IMAMAT, .ISMAILI, .SBI, .STATEBANK, .OLAYANGROUP, .FLIR, HKT, .GUARDIAN, .XN--W4RS40L, .TEVA, .FINANCIAL, .UPS, .MLB, .REALESTATE, .SHOP, .AETNA, .BLOG, .DOT, .MATTEL, .NETFLIX
+- SERVER: Updated .DELOITTE, .CAT, .REDSTONE, .LOCUS, .XIN, .XN--E1A4C
+
+**beta-1**
+
+- SERVER: Added .CLINIQUE, .LIVING, .PROMO, .BAIDU, .TUBE, .DUBAI, .FRESENIUS, .VOLKSWAGEN, .WEATHER, .COMPARE, .ISELECT, .MAKEUP, .SELECT, .SKIN, .SOFTBANK, .ALIBABA, .ALIPAY, .XN--G3XX48C, .LIFEINSURANCE, .EDEKA, .TIFFANY, .TMALL, .FRONTIER, .QUEST, .XN--8Y0A063A, .PAMPEREDCHEF, .TAOBAO, .ADAC, .HEALTH, .HELSINKI, .LANXESS, .WEATHERCHANNEL, .NIKON, .DELOITTE, .UNICOM, .XN--BCK1B9A5DRE4C, .XN--E1A4C, .FLICKR, .YAHOO, .TELECITY, .TUNES, .SONG, .TVS, .GALLUP, .HDFCBANK, .NATURA, .PWC, .WOLTERSKLUWER, .XN--MIX891F, .XN--JVR189M, .STORE, .VIKING, .PASSAGENS, .VUELOS, .TUNES, .COUPON, .SPOT, .XN--1CK2E1B, .XN--CCK2B3B, .XN--GCKR3F0F, .XN--ROVU88B, .KERRYHOTELS, .KERRYLOGISTICS, .KERRYPROPERTIES, .KUOKGROUP, .XN--W4R85EL8FHU5DNRA, .CHASE, .JPMORGAN, .AVIANCA, .BCG, .GMBH, .LOCUS, .TOTAL
+- SERVER: Updated .RW, .GA, .MN, .PM, .RE, .WF, .YT, .TG, .TV, .SFR, .XN--NGBE9E0A, .KFH, .KN, .BZH, .XN--VUQ861B, .JOBS, .HIV, .PRO, .XN--KPUT3I
+
+- CHANGED: Removed support for Ruby < 2.0
+
+- REMOVED: Deleted deprecated Whois.query method.
+
+
+## Release 3.6.5
 
 - SERVER: Added .PARS, .XN--MGBT3DHD, .REDUMBRELLA, .TRV, .TUSHU, .WATCHES, .XN--ECKVDTC9D, .KFH, .KPN, .SHELL, .TRAVELERSINSURANCE, .WANGGOU, .XN--KPU716F, .XN--NGBE9E0A, .XN--PBT977C, .FORD, .JMP, .LINCOLN, .SAS, .STORAGE, .XN--JLQ61U9W7B, .ANALYTICS, .MOBILITY, .XN--MGBB9FBPOB, .CONTACT, .PID, .STAR, .WEBER, .BOSCH, .DEALER, .FOX, .LAMER, .ORIGINS, .REXROTH, .SAFETY, .SCHAEFFLER, .STATEFARM
 
@@ -9,33 +144,33 @@
 
 - SERVER: Sync Centralnic definitions. Added .COM.SE, .HU.COM, .HU.NET, .UY.COM, .ZA.BZ, .AFRICA.COM, .IN.NET
 
-- CHANGED: Updated whois.tld.ee to the new response format (GH-489, GH-490). [Thanks @tanelj]
+- CHANGED: Updated whois.tld.ee to the new response format (GH-489, GH-490). [thanks @tanelj]
 
 
-#### Release 3.6.4
+## Release 3.6.4
 
 - SERVER: Added .ROCHER, .XN--VUQ861B, .CITYEATS, .CREDITUNION, .LIFESTYLE, .VANA, .COMSEC, .FAIRWINDS, .GRAINGER, .TAB, .BROADWAY, .AUDI, .BOEHRINGER, .BOSTIK, .BUGATTI, .LAMBORGHINI, .VERISIGN, .VIP., .SFR, .INSURANCE, .MED, .NORTON, .SYMANTEC, .AUTHOR, .BOOK, .BOT, .BUY, .CALL, .CIRCLE, .FAST, .FIRESTONE, .GOT, .JOT, .JOY, .LIKE, .NOWRUZ, .PIN, .READ, .ROOM, .SAFE, .SALON, .SHARP, .SHIA, .SMILE, .TCI, .TRAVELERS, .ZERO
 
 - SERVER: Deleted .TP, .AN
 
-- NEW: Added whois.nic.tech parser (GH-443). [Thanks @mattbrictson]
+- NEW: Added whois.nic.tech parser (GH-443). [thanks @mattbrictson]
 
-- NEW: Added whois.35.com parser (GH-391). [Thanks @alpo]
+- NEW: Added whois.35.com parser (GH-391). [thanks @alpo]
 
-- NEW: Added whois.nic.space parser (GH-463, GH-374). [Thanks @linrock]
+- NEW: Added whois.nic.space parser (GH-463, GH-374). [thanks @linrock]
 
-- NEW: Added whois.nic.xyz parser (GH-373, GH-460). [Thanks @mpchadwick]
+- NEW: Added whois.nic.xyz parser (GH-373, GH-460). [thanks @mpchadwick]
 
-- FIXED: Removed option to /usr/bin/env as not supported on all platforms (GH-453). [Thanks @martin-schmidt]
+- FIXED: Removed option to /usr/bin/env as not supported on all platforms (GH-453). [thanks @martin-schmidt]
 
-- CHANGED: Updated whois.wildwestdomains.com to the new response format (GH-392, GH-462). [Thanks @linrock]
+- CHANGED: Updated whois.wildwestdomains.com to the new response format (GH-392, GH-462). [thanks @linrock]
 
 - CHANGED: Updated whois.afilias.info to the new response format (GH-481).
 
-- CHANGED: whois.aero now recognizes reserved domains (GH-464, GH-418). [Thanks @linrock]
+- CHANGED: whois.aero now recognizes reserved domains (GH-464, GH-418). [thanks @linrock]
 
 
-#### Release 3.6.3
+## Release 3.6.3
 
 - SERVER: Added .ACO, .AAA, .GEA, .STCGROUP, .VIVA, .GROUP, .CEB, .FAGE, .MOM, .AMICA, .STC, .CIPRIANI, .KINDER, .XN--11B4C3D, .XN--3PXU8K, .XN--42C2D9A, .XN--9DBQ2A, .XN--C2BR7G, .XN--FHBEI, .XN--J1AEF, .XN--MK1BU44C, .XN--PSSY2U, .XN--T60B56A, .XN--TCKWE, .XN--EFVY88H, .CSC, .CAR, .PROTECTION, .STADA, .THEATRE, .LINDE, .SECURITY, .BMS, .LTD, .OBI, .BOM, .FINAL, .HYUNDAI, .KIA, .SEVEN, .STOCKHOLM, .CLUBMED, .DELL, .ARAMCO, .XN--MGBA3A3EJT, .MOI, .MTR, .VIRGIN, .YAMAXUN, .GUCCI, .JAGUAR, .LANDROVER, .RWE, .ZARA, .MEO, .PING, .SAPO, .SBS, .AARP, .APPLE, .BEATS, .XN--MGBTX2B, .XN--QXAM
 
@@ -44,29 +179,29 @@
 - SERVER: Disabled whois.edu.cn as it has not been working for the last 6 years (GH-59).
 
 
-#### Release 3.6.2
+## Release 3.6.2
 
 - SERVER: Updated .LOVE
 
-- NEW: Added capetown-whois.registry.net.za, durban-whois.registry.net.za, joburg-whois.registry.net.za, org-whois.registry.net.za parsers (GH-405). [Thanks @sheldonh]
+- NEW: Added capetown-whois.registry.net.za, durban-whois.registry.net.za, joburg-whois.registry.net.za, org-whois.registry.net.za parsers (GH-405). [thanks @sheldonh]
 
-- CHANGED: Updated whois.cnnic.cn to the new response format (GH-432). [Thanks @ledowong]
+- CHANGED: Updated whois.cnnic.cn to the new response format (GH-432). [thanks @ledowong]
 
-- CHANGED: Added expires_on at "co.jp" domain (GH-437). [Thanks @kubihie]
+- CHANGED: Added expires_on at "co.jp" domain (GH-437). [thanks @kubihie]
 
 
-#### Release 3.6.1
+## Release 3.6.1
 
-- SERVER: Added .co.com (GH-428) [Thanks @turigabor], .STATOIL, .CROWN, .ACCOUNTANT, .DATE, .DOHA, .DOWNLOAD, .FAITH, .LOAN, .MOVIE, .MTN, .PANERAI, .REVIEW, .TICKETS, .WIN, .ACCENTURE, .NEC, .PHILIPS, .XN--FJQ720A, .COUPONS, .ICBC, .SOCCER, .FYI, .JLL, .MBA, .THD, .BBVA, .SANDVIK, .SANDVIKCOROMANT, .WALTER, .AIRTEL, .BARCELONA, .BCN, .GAME, .JPRS, .LIVE, .STUDIO, .BING, .HOTMAIL, .JLC, .MICROSOFT, .WINDOWS, .PLAY, .AEG, .DRIVE, .GENTING, .CBA, .COMMBANK, .NETBANK, .RICOH, .STARHUB, .VISTA, .VISTAPRINT, .OFFICE, .SCOR, .SKYPE, .LAW, .BNL, .BRADESCO, .HOTELES, .OMEGA, .SWATCH, .TELEFONICA, .LANCASTER, .NOKIA, .ICE, .ITAU, .LEXUS, .MAN, .BET, .SANOFI, .SRL, .TATAMOTORS, .IPIRANGA, .LEXUS, .PET, .TOYOTA, .LIXIL, .BOOTS, .CHANEL, .VIN, .WINE, .XPERIA, .GIVING, .FAMILY, .SEEK
+- SERVER: Added .co.com (GH-428) [thanks @turigabor], .STATOIL, .CROWN, .ACCOUNTANT, .DATE, .DOHA, .DOWNLOAD, .FAITH, .LOAN, .MOVIE, .MTN, .PANERAI, .REVIEW, .TICKETS, .WIN, .ACCENTURE, .NEC, .PHILIPS, .XN--FJQ720A, .COUPONS, .ICBC, .SOCCER, .FYI, .JLL, .MBA, .THD, .BBVA, .SANDVIK, .SANDVIKCOROMANT, .WALTER, .AIRTEL, .BARCELONA, .BCN, .GAME, .JPRS, .LIVE, .STUDIO, .BING, .HOTMAIL, .JLC, .MICROSOFT, .WINDOWS, .PLAY, .AEG, .DRIVE, .GENTING, .CBA, .COMMBANK, .NETBANK, .RICOH, .STARHUB, .VISTA, .VISTAPRINT, .OFFICE, .SCOR, .SKYPE, .LAW, .BNL, .BRADESCO, .HOTELES, .OMEGA, .SWATCH, .TELEFONICA, .LANCASTER, .NOKIA, .ICE, .ITAU, .LEXUS, .MAN, .BET, .SANOFI, .SRL, .TATAMOTORS, .IPIRANGA, .LEXUS, .PET, .TOYOTA, .LIXIL, .BOOTS, .CHANEL, .VIN, .WINE, .XPERIA, .GIVING, .FAMILY, .SEEK
 
 - SERVER: Updated .CR, .VG, .BUZZ, .TECH, .GDN
 
-- NEW: Added whois.safenames.net (GH-385) parser. [Thanks @robholland]
+- NEW: Added whois.safenames.net (GH-385) parser. [thanks @robholland]
 
-- CHANGED: Updated whois.nic.as to the new response format (GH-334). [Thanks @case]
+- CHANGED: Updated whois.nic.as to the new response format (GH-334). [thanks @case]
 
 
-#### Release 3.6.0
+## Release 3.6.0
 
 - SERVER: Added .MMA, .XN--30RR7Y, .LOVE, .SCHOLARSHIPS, .XN--NYQY26A, .CYOU, .RACING, .XN--KCRX77D1X4A, .DOOSAN, .GARDEN, .IWC, .LIDL, .OSAKA, .SCHWARZ, .SEW, .SALE, .VIDEO, .ZUERICH, .SHRIRAM, .BANK, .FIT, .KDDI, .LAT, .LOTTE, .MARRIOTT, .BARCLAYCARD, .BARCLAYS, .DABUR, .DCLK, .DESIGN, .GOOG, .HANGOUT, .HERMES, .IFM, .JCB, .TEMASEK, .XN--B4W605FERD, .BINGO, .CANON, .CHAT, .STYLE, .TENNIS, .TOSHIBA, .CASINO, .FANS, .FOOTBALL, .GOLDPOINT, .SCHOOL, .YODOBASHI, .EPSON, .GOO, .JAVA, .LECLERC, .ORACLE, .MAIF, .XN--MXTQ1M, .DATSUN, .INFINITI, .MTPC, .NISSAN, .BROTHER, .CHLOE, .ERNI, .FOREX, .MARKETS, .CFD, .SPREADBETTING, .TRADING, .FAN, .ONLINE, .PAGE, .PIAGET, .SITE, .BBC, .NEWS, .TECH, .KOMATSU, .SAP, .BOND, .XN--9ET52U, .AFL, .REDSTONE, .SEAT, .SEX, .BROKER, .DOG, .RENT, .SWISS, .HONDA, .WEIR, .BRIDGESTONE, .HITACHI, .SENER, .TORAY, .SKY, .XN--IMR513N, .BIBLE, .HOMEDEPOT, .XBOX, .AZURE, .ICU, .THEATER, .EARTH, .EXPRESS, .CAFE, .BAUHAUS, .ADS, .FILM, .GOLD, .GOLF, .GUGE, .PLUS, .TOURS, .XN--VUQ861B, .JEWELRY, .SHOW, .SONY, .TEAM, .XEROX, .AIG, .AUTO, .CARS, .CFA, .LIAISON, .LOL, .NADEX, .HOCKEY, .RUN, .TAXI, .XN--ESTV75G, .XN--MGBPL2FH, .XN--Y9A3AQ, .CORSICA, .LUPIN, .APP, .SAKURA, .BENTLEY, .HSBC, .IINET, .ORANGE, .FORUM, .REALTY, .AUTOS, .LASALLE, .MONTBLANC, .BHARTI, .SNCF, .MEN
 
@@ -81,68 +216,68 @@
 - CHANGED: Updated .MA parser and definition from whois.iam.net.ma to whois.registre.ma
 
 
-#### Release 3.5.9
+## Release 3.5.9
 
 - SERVER: Added .KYOTO, .ONE, .CRICKET, .PARTY, .XN--45Q11C, XN--CZRS0T, .SAMSUNG, .CARTIER, .ADULT, .EUROVISION, .FASHION, .PORN, .TRUST, .KOELN, .XN--C1AVG, .NYC, .SAMSUNG, .COACH, .EVERBANK, .LEGAL, .MEMORIAL, .MONEY, .AQUARELLE, .IRISH, .LATROBE, .XN--HXT814E, .SKY, .DEV, .DOCS, .TYRES, .DOOSAN, .NTT, .AMSTERDAM, .FLOWERS, .GGEE, .CBN, .GDN, .APARTMENTS, .NICO, .SAXO, .BOATS, .COURSES, .STUDY, .SUCKS, .XN--90AIS, .ABBOTT, .PICTET, .XIN, .FANS
 
 - SERVER: Updated .SI, .WHOSWHO, .QUEBEC, .GLOBAL, .REIT, .BM (GH-397 @ydnar)
 
-- FIXED: whois.schlund.info crashes with empty update date (GH-398). [Thanks @alexaitken]
+- FIXED: whois.schlund.info crashes with empty update date (GH-398). [thanks @alexaitken]
 
 
-#### Release 3.5.8
+## Release 3.5.8
 
 - SERVER: Created .FIRMDALE, .MADRID, .XN--FLW351E, .XN--QCKA1PMC, .LDS, .MORMON
 
 - SERVER: Updated .TC
 
-- NEW: whois.registry.om now recognizes reserved domains (GH-332). [Thanks @case]
+- NEW: whois.registry.om now recognizes reserved domains (GH-332). [thanks @case]
 
 - FIXED: Fixed invalid JSON definition file (GH-349).
 
-- FIXED: Fixed the ARIN referral regex to correctly consider ports optional (GH-350). [Thanks @jrideout]
+- FIXED: Fixed the ARIN referral regex to correctly consider ports optional (GH-350). [thanks @jrideout]
 
 
-#### Release 3.5.7
+## Release 3.5.7
 
 - SERVER: Updated .AW, .BW, .GQ, .MK, .ML, .MZ, .PF, .VU, .ZM, .KIWI, .CAREER, .REISE, .VERSICHERUNG, .HOST, .PRESS, .HAMBURG, .BRUSSELS, .VLAANDEREN
 
 - SERVER: Created .BLOOMBERG, .ENERGY, .YANDEX, .PRAXI, .WHOSWHO, .WILLIAMHILL, .SUZUKI, .SCIENCE, .REALTOR, .SYDNEY, .TAIPEI, .DELIVERY, .DIRECT, .PLACE, .CITY, .DEALS, .AUCTION, .HEALTHCARE, .CANCERRESEARCH, .CUISINELLA, .SCHMIDT, .MELBOURNE, .KRD, .NRW, .SCB, .LACAIXA, .LGBT, .NGO, .ONG, .SPIEGEL, .NRA, .GENT, .REIT, .ANDROID, .TOP, .WALES, .SCA, .BNPPARIBAS, .EMERCK, .TATAR, .CYMRU, .RESTAURANT, .SARL, .XN--1QQW23A, .XN--XHQ521B, .NETWORK, .BUSINESS, .XN--VHQUV, .GIFTS, .HOSTING, .HELP, .DIET, .OOO, .UOL, .PROPERTY, .LTDA, .HOW, .CARAVAN, .CLICK, .CERN, .HERE, .ESQ, .GMAIL, .YOUTUBE, .PROD, .GBIZ, .IMMO, .OTSUKA, .DAD, .BOO, .DAY, .EAT, .FRL, .MOV, .NEW, .RSVP, .MEME, .ZIP, .PROF, .NEXUS, .GOOGLE, .GLE, .FLY, .CHROME, .CHANNEL, .CAL, .ING, .WORLD, .PIZZA, .PHARMACY, .WME, .GMX, .HOMES, .HORSE, .XN--P1ACF, .TUI, .POHL, .ALLFINANZ, .DVAG, .XN--VERMGENSBERATUNG-PWB, .XN--VERMGENSBERATER-CTB, .FORSALE, .IBM, .ALSACE, .ABOGADO, .BAND, .CRS, .FLSMIDTH, .POKER, .RIP, .WEDDING, .YOGA, .BUDAPEST, .CASA, .WORK
 
 
-#### Release 3.5.6
+## Release 3.5.6
 
 - SERVER: Created .AUDIO, .BEER, .CHURCH, .GUIDE, .HIPHOP, .JUEGOS, .LIFE, .LOANS, .LUXE, .BEST, .AUTOS, .HOMES, .MOTORCYCLES, .REISE, .RIO, .VERSICHERUNG, .YACHTS, .XN, .DEGREE, .SPACE, .WEBSITE, .ATTORNEY, .DENTIST, .HIV, .HOST, .LAWYER, .MARKET, .MORTGAGE, .PRESS, .SOFTWARE, .VET, .BIO, .ARMY, .ENGINEER, .GIVES, .HAMBURG, .NAVY, .NHK, .REHAB, .REPUBLICAN, .TIROL, .GLOBAL, .ORGANIC, .SCOT, .BZH, .XN, .BRUSSELS, .SURF, .VLAANDEREN, .CAPETOWN, .DURBAN, .GREEN, .JOBURG, .LOTTO, .OVH, .PHYSIO, .BMW, .CEO, .MINI, .ACTIVE
 
 - CHANGED: Updated whois.nic.cx to the new response format.
 
-- FIXED: ruby-whois --version crashes (GH-356). [Thanks @micat]
+- FIXED: ruby-whois --version crashes (GH-356). [thanks @micat]
 
-- FIXED: whois.register.com parser crashes when the update date is empty (GH-353). [Thanks @alexaitken]
+- FIXED: whois.register.com parser crashes when the update date is empty (GH-353). [thanks @alexaitken]
 
 
-#### Release 3.5.5
+## Release 3.5.5
 
-- NEW: Added registrar and contact support for whois.dns.lu (GH-329). [Thanks @huyphan]
+- NEW: Added registrar and contact support for whois.dns.lu (GH-329). [thanks @huyphan]
 
 - CHANGED: Updated whois.iis.se and whois.iis.nu to the new response format (GH-328).
 
-- FIXED: whois.fi parser crashes when the domain is reserved (GH-339). [Thanks @case]
+- FIXED: whois.fi parser crashes when the domain is reserved (GH-339). [thanks @case]
 
-- FIXED: whois.whois.nic.asia parser crashes when the status is reserved (GH-340). [Thanks @case]
+- FIXED: whois.whois.nic.asia parser crashes when the status is reserved (GH-340). [thanks @case]
 
-- FIXED: whois.netcom.cm parser crashes when the status is suspended (GH-333). [Thanks @case]
+- FIXED: whois.netcom.cm parser crashes when the status is suspended (GH-333). [thanks @case]
 
-- FIXED: whois.nic.gd parser crashes when the domain is reserved (GH-335). [Thanks @case]
+- FIXED: whois.nic.gd parser crashes when the domain is reserved (GH-335). [thanks @case]
 
 
-#### Release 3.5.4
+## Release 3.5.4
 
 - SERVER: Created .QUEBEC, .COLLEGE, .DESI, .FEEDBACK, .ROCKS, .XN, .ASSOCIATES, .CAPITAL, .CAREER, .ENGINEERING, .EUS, .GAL, .GRIPE, .LEASE, .MEDIA, .PICTURES, .REISEN, .SERVICES, .TOWN, .TOYS, .UNIVERSITY, .XN, .FOO, .FROGANS, .PARIS, .SOY, .BLACKFRIDAY, .CLINIC, .FITNESS, .SCHULE, .CARE, .CASH, .DENTAL, .DISCOUNT, .EXCHANGE, .FAIL, .FINANCIAL, .FUND, .FURNITURE, .GRATIS, .INVESTMENTS, .LIMITED, .SURGERY, .TAX, .WTF, .MOSCOW, .XN, .CREDITCARD, .FINANCE, .INSURE, .WTC, .AIRFORCE, .BAYERN, .GLOBO, .ACCOUNTANTS, .CLAIMS, .CREDIT, .DIGITAL
 
 - SERVER: Updated .CEO, .CLUB, .VG
 
-- FIXED: whois.enom.com and whois.yoursrs.com parsers crash when trying to access an empty update date (GH-327). [Thanks @alexaitken]
+- FIXED: whois.enom.com and whois.yoursrs.com parsers crash when trying to access an empty update date (GH-327). [thanks @alexaitken]
 
 - NEW: whois.markmonitor.com parser now recognizes throttled responses.
 
@@ -152,26 +287,26 @@
 
 - CHANGED: Updated whois.arnesi.si to the new response format.
 
-- CHANGED: Updated whois.dreamhost.com to the new response format (GH-326). [Thanks @shingonoide]
+- CHANGED: Updated whois.dreamhost.com to the new response format (GH-326). [thanks @shingonoide]
 
-- CHANGED: whois.cctld.uz now supports updated_on (GH-315). [Thanks @huyphan]
+- CHANGED: whois.cctld.uz now supports updated_on (GH-315). [thanks @huyphan]
 
 
-#### Release 3.5.3
+## Release 3.5.3
 
 - CHANGED: Updated whois.pir.org to the new response format.
 
 
-#### Release 3.5.2
+## Release 3.5.2
 
 - SERVER: Added new gTLDs
 
 
-#### Release 3.5.1
+## Release 3.5.1
 
-- NEW: Added whois.corporatedomains.com parser (GH-311). [Thanks @huyphan]
+- NEW: Added whois.corporatedomains.com parser (GH-311). [thanks @huyphan]
 
-- CHANGED: Added ActiveSupport as dependency (GH-317) [Thanks @byroot].
+- CHANGED: Added ActiveSupport as dependency (GH-317) [thanks @byroot].
 
 - FIXED: NameError: wrong constant name when querying IPs (GH-310).
 
@@ -182,9 +317,9 @@
 - FIXED: whois.ua parser crashes when the status is clientTransferProhibited.
 
 
-#### Release 3.5.0
+## Release 3.5.0
 
-- SERVER: Updated list of latest ASN allocations of 16-bit & 32-bit ASN's from IANA (GH-293). [Thanks @itsbalamurali]
+- SERVER: Updated list of latest ASN allocations of 16-bit & 32-bit ASN's from IANA (GH-293). [thanks @itsbalamurali]
 
 - SERVER: Added new gTLDs (GH-305)
 
@@ -199,7 +334,7 @@
 - FIXED: whois.registry.net.za parser crashes with some registrant contact formats.
 
 
-#### Release 3.4.5
+## Release 3.4.5
 
 - SERVER: Added new IDN TLDs: .XN--3BST00M, .XN--3DS443G, .XN--55QX5D, .XN--6FRZ82G, .XN--6QQ986B3XL, .XN--FIQ228C5HS, .XN--FIQ64B, .XN--IO0A7I, .XN--CG4BKI, .XN--MGBAB2BD, .XN--55QW42G, .XN--ZFR164B
 
@@ -224,16 +359,16 @@
 - CHANGED: Afilias is using a slightly different whois response for some TLDs, including .INFO and .XXX (GH-304)
 
 
-#### Release 3.4.4
+## Release 3.4.4
 
 - CHANGED: Updated IBC parser and fixtures (.IO, .AC, .SH and .TM).
 
 - CHANGED: Backported several fixture updates.
 
-- CHANGED: Updated whois.pir.org parser to the new response format (GH-300). [Thanks @muffinista]
+- CHANGED: Updated whois.pir.org parser to the new response format (GH-300). [thanks @muffinista]
 
 
-#### Release 3.4.3
+## Release 3.4.3
 
 - SERVER: Updated .COM, .NET, .CC, .WS TLD definitions.
 
@@ -256,37 +391,37 @@
 - CHANGED: Updated whois.nic.gl parser to the new response format.
 
 
-#### Release 3.4.2
+## Release 3.4.2
 
 - CHANGED: Updated whois.registry.net.za parser to the new response format.
 
-- CHANGED: Updated whois.ascio.com parser to the new response format (GH-285). [Thanks @takama]
+- CHANGED: Updated whois.ascio.com parser to the new response format (GH-285). [thanks @takama]
 
 
-#### Release 3.4.1
+## Release 3.4.1
 
 - SERVER: Updated .XN--NGBC5AZD IDN TLD definition.
 
 - NEW: whois.whois.kenic.or.ke parser now recognizes invalid status.
 
-- NEW: Added whois.tucows.com parser (GH-260). [Thanks @takama]
+- NEW: Added whois.tucows.com parser (GH-260). [thanks @takama]
 
-- NEW: Added whois.wildwestdomains.com parser (GH-271). [Thanks @gromnsk]
+- NEW: Added whois.wildwestdomains.com parser (GH-271). [thanks @gromnsk]
 
-- NEW: Added whois.pairnic.com parser (GH-275). [Thanks @gromnsk]
+- NEW: Added whois.pairnic.com parser (GH-275). [thanks @gromnsk]
 
-- NEW: Added whois.1und1.info parser (GH-278). [Thanks @gromnsk]
+- NEW: Added whois.1und1.info parser (GH-278). [thanks @gromnsk]
 
-- FIXED: whois.dk-hostmaster.dk crashes when the status is `reserved` (GH-281). [Thanks @Pietr]
+- FIXED: whois.dk-hostmaster.dk crashes when the status is `reserved` (GH-281). [thanks @Pietr]
 
 - CHANGED: Updated whois.nic.hu parser to the new response format.
 
-- CHANGED: Updated whois.networksolutions.com parser to the new response format (GH-280). [Thanks @takama]
+- CHANGED: Updated whois.networksolutions.com parser to the new response format (GH-280). [thanks @takama]
 
 - CHANGED: Updated whois.gandi.net parser to the new response format.
 
 
-#### Release 3.4.0
+## Release 3.4.0
 
 - SERVER: Added .XN--MGBX4CD0AB (.ایران, Iran) IDN TLD definition.
 
@@ -298,15 +433,15 @@
 
 - NEW: Scanners now accepts customizable settings.
 
-- NEW: Added whois.yoursrs.com parser (GH-266). [Thanks @takama]
+- NEW: Added whois.yoursrs.com parser (GH-266). [thanks @takama]
 
-- NEW: Added whois.ascio.com parser (GH-262). [Thanks @takama]
+- NEW: Added whois.ascio.com parser (GH-262). [thanks @takama]
 
-- NEW: Added whois.rrpproxy.net parser (GH-259). [Thanks @takama]
+- NEW: Added whois.rrpproxy.net parser (GH-259). [thanks @takama]
 
-- NEW: Added whois.schlund.info parser (GH-270). [Thanks @takama]
+- NEW: Added whois.schlund.info parser (GH-270). [thanks @takama]
 
-- NEW: Added whois.udag.net parser (GH-272). [Thanks @gromnsk]
+- NEW: Added whois.udag.net parser (GH-272). [thanks @gromnsk]
 
 - NEW: Added whois.nic.bj parser (GH-6).
 
@@ -320,29 +455,29 @@
 
 - CHANGED: Changed .SE TLD to the new response format and parser.
 
-- CHANGED: Updated whois.register.com parser to the new response format (GH-273). [Thanks @gromnsk]
+- CHANGED: Updated whois.register.com parser to the new response format (GH-273). [thanks @gromnsk]
 
 
-#### Release 3.3.1
+## Release 3.3.1
 
 - SERVER: Updated .KR, .ES (GH-267) TLD definitions.
 
-- NEW: Added whois.nic.es parser (GH-267). [Thanks @takama]
+- NEW: Added whois.nic.es parser (GH-267). [thanks @takama]
 
-- NEW: Added whois.gandi.net parser (GH-261). [Thanks @takama]
+- NEW: Added whois.gandi.net parser (GH-261). [thanks @takama]
 
-- CHANGED: Updated whois.enom.com parser to the new response format (GH-269). [Thanks @takama]
+- CHANGED: Updated whois.enom.com parser to the new response format (GH-269). [thanks @takama]
 
 
-#### Release 3.3.0
+## Release 3.3.0
 
 - SERVER: Added .CF TLD definition.
 
 - NEW: Added whois.dot.cf parser.
 
-- NEW: Added support for ASN queries (GH-243). [Thanks @linrock]
+- NEW: Added support for ASN queries (GH-243). [thanks @linrock]
 
-- FIXED: Added contact support for whois.nic.ch (GH-246). [Thanks @Pietr]
+- FIXED: Added contact support for whois.nic.ch (GH-246). [thanks @Pietr]
 
 - CHANGED: Deprecated Whois.query. Replaced with Whois.lookup to match client. Fixed README to use Whois.whois instead of Whois.lookup
 
@@ -350,14 +485,14 @@
 
 - FIXED: whois.cira.ca should support `pending delete` status.
 
-- FIXED: whois.fi should support `Grace Period` status (GH-252). [Thanks @Pietr]
+- FIXED: whois.fi should support `Grace Period` status (GH-252). [thanks @Pietr]
 
-- FIXED: additional status for whois.ua (GH-244). [Thanks @Pietr]
+- FIXED: additional status for whois.ua (GH-244). [thanks @Pietr]
 
-- FIXED: whois.jprs.jp should support `Registered` status (GH-253). [Thanks @Pietr]
+- FIXED: whois.jprs.jp should support `Registered` status (GH-253). [thanks @Pietr]
 
 
-#### Release 3.2.1
+## Release 3.2.1
 
 - NEW: Added full whois.nic.tr parser.
 
@@ -378,7 +513,7 @@
 - CHANGED: Deprecate Whois::Record::Contact::TYPE_ADMIN in favor of Whois::Record::Contact::TYPE_ADMINISTRATIVE
 
 
-#### Release 3.2.0
+## Release 3.2.0
 
 - SERVER: Added .JP.NET (GH-240), XN--J1AMH TLD definitions.
 
@@ -401,7 +536,7 @@
 - FIXED: Arin adapter is incorrectly passing an Arin flag to referral queries.
 
 
-#### Release 3.1.3
+## Release 3.1.3
 
 - SERVER: Updated .GD (GH-227), .TC (GH-228) TLD definitions.
 
@@ -418,15 +553,15 @@
 - FIXED: whois.ua is mixing two kinds of responses (GH-235).
 
 
-#### Release 3.1.2
+## Release 3.1.2
 
-- NEW: Added full whois.comlaude.com parser (GH-222). [Thanks @delwyn]
+- NEW: Added full whois.comlaude.com parser (GH-222). [thanks @delwyn]
 
 - NEW: Added #domain, #domain_id to whois.tcinet.ru.
 
-- NEW: Added full whois.eu parser (GH-223). [Thanks @delwyn]
+- NEW: Added full whois.eu parser (GH-223). [thanks @delwyn]
 
-- FIXED: ARIN queries required additional params (GH-220, GH-10). [Thanks @linrock]
+- FIXED: ARIN queries required additional params (GH-220, GH-10). [thanks @linrock]
 
 - FIXED: Fixed ARPA Reverse DNS lookup.
 
@@ -437,18 +572,18 @@
 - FIXED: whois.nic.fr parser crashes when the contact has no changed attribute (GH-226).
 
 
-#### Release 3.1.1
+## Release 3.1.1
 
-- FIXED: Fixed CLI crash (GH-219). [Thanks @linrock]
+- FIXED: Fixed CLI crash (GH-219). [thanks @linrock]
 
 
-#### Release 3.1.0
+## Release 3.1.0
 
 - SERVER: Added .POST (GH-192) TLD definition.
 
 - SERVER: Updated .BN (GH-214), .SY (GH-196) TLD definitions.
 
-- NEW: Added #domain and #registrar to whois.dns.be parser (GH-216). [Thanks @chuckadams]
+- NEW: Added #domain and #registrar to whois.dns.be parser (GH-216). [thanks @chuckadams]
 
 - NEW: Added full whois.dotpostregistry.net parser (GH-192).
 
@@ -456,7 +591,7 @@
 
 - NEW: Added whois.bn parser (GH-214).
 
-- CHANGED: Rescue all SystemCallError instead of a few Errno errors (GH-212). [Thanks @mat813]
+- CHANGED: Rescue all SystemCallError instead of a few Errno errors (GH-212). [thanks @mat813]
 
 - CHANGED: Removed deprecated method Whois::Client#query.
 
@@ -468,12 +603,12 @@
 
 - FIXED: whois.dns.pl crashes when expiration date is not defined.
 
-- FIXED: Handle ReferralServer directive in ARIN whois queries (GH-204, GH-37). [Thanks @linrock]
+- FIXED: Handle ReferralServer directive in ARIN whois queries (GH-204, GH-37). [thanks @linrock]
 
-- FIXED: Record#technical_contact raised a NoMethodError (GH-217). [Thanks @yspro]
+- FIXED: Record#technical_contact raised a NoMethodError (GH-217). [thanks @yspro]
 
 
-#### Release 3.0.0
+## Release 3.0.0
 
 - SERVER: Added .AX TLD definition.
 
@@ -551,11 +686,11 @@
 
 - CHANGED: Updated whois.cnnic.cn parser to the new response format.
 
-- CHANGED: Updated whois.thnic.co.th parser to the new response format (GH-194). [Thanks @ATimofeev]
+- CHANGED: Updated whois.thnic.co.th parser to the new response format (GH-194). [thanks @ATimofeev]
 
 - CHANGED: Updated whois.nic.ms parser to the new response format.
 
-- CHANGED: whois.coza.net.za became whois.registry.net.za (GH-191). [Thanks @rorymckinley]
+- CHANGED: whois.coza.net.za became whois.registry.net.za (GH-191). [thanks @rorymckinley]
 
 - CHANGED: Definitions are now stored as JSON.
 
@@ -587,7 +722,7 @@
 
 - FIXED: whois.nic.cz crashes when nsset node has the same ID of a contact.
 
-- FIXED: whois.register.com fails to parse name servers in some cases (GH-207). [Thanks @stormsilver]
+- FIXED: whois.register.com fails to parse name servers in some cases (GH-207). [thanks @stormsilver]
 
 - FIXED: whois.nc crashes when the address is missing the state.
 
@@ -615,7 +750,7 @@
   - Whois::PropertyNotAvailable -> Whois::AttributeNotImplemented
 
 
-#### Release 2.7.0
+## Release 2.7.0
 
 - SERVER: Added .IQ TLD server (GH-171).
 
@@ -629,7 +764,7 @@
 
 - NEW: Added full whois.register.com parser.
 
-- NEW: whois.networksolutions.com parser now recognizes throttled responses (GH-182). [Thanks @JustinCampbell]
+- NEW: whois.networksolutions.com parser now recognizes throttled responses (GH-182). [thanks @JustinCampbell]
 
 - NEW: Added full whois.cmc.iq parser (GH-171).
 
@@ -641,7 +776,7 @@
 
 - NEW: Added full whois.monic.mo parser.
 
-- FIXED: Fixed whois.register.com parser for enom formats (GH-181). [Thanks @JustinCampbell]
+- FIXED: Fixed whois.register.com parser for enom formats (GH-181). [thanks @JustinCampbell]
 
 - FIXED: whois.jprs.js parser should support status `Suspended`.
 
@@ -651,10 +786,10 @@
 
 - CHANGED: Changed .NAME to a formatted adapter to fetch additional properties.
 
-- CHANGED: whois.dns.pl now supports expires_on (GH-185). [Thanks @y3ti]
+- CHANGED: whois.dns.pl now supports expires_on (GH-185). [thanks @y3ti]
 
 
-#### Release 2.6.4
+## Release 2.6.4
 
 - SERVER: Added .CW TLD server.
 
@@ -676,7 +811,7 @@
 
 - FIXED: whois.rnids.rs parser should support statuses Locked, Expired, and In Transfer.
 
-- FIXED: whois.nic.gs parser should support status `Excluded - Pending Delete - Restorable` (GH-180). [Thanks @smith]
+- FIXED: whois.nic.gs parser should support status `Excluded - Pending Delete - Restorable` (GH-180). [thanks @smith]
 
 - CHANGED: Deprecated options[:web] for :web adapter in favor of options[:url].
 
@@ -689,31 +824,31 @@
 - CHANGED: Removed support for .gemtest and removed /spec folder from the packaged gem.
 
 
-#### Release 2.6.3
+## Release 2.6.3
 
 - NEW: whois.registrypro.pro is now a full parser.
 
-- FIXED: In some cases the parser class is not correctly detected from hostname (GH-173). [Thanks @JustinCampbell]
+- FIXED: In some cases the parser class is not correctly detected from hostname (GH-173). [thanks @JustinCampbell]
 
 - FIXED: whois.ua parser raises ArgumcentError when the created_on object invalid data.
 
-- FIXED: Whois::Server may occasionally raise an error trying to resolve an IPv6 matching query object (GH-174). [Thanks @aeden].
+- FIXED: Whois::Server may occasionally raise an error trying to resolve an IPv6 matching query object (GH-174). [thanks @aeden].
 
 - CHANGED: Updated whois.registrypro.pro parser to the new response format.
 
 
-#### Release 2.6.2
+## Release 2.6.2
 
 - SERVER: Added .SX TLD server (GH-170).
 
-- NEW: Added full whois.networksolutions.com parser (GH-168). [Thanks @bramp]
+- NEW: Added full whois.networksolutions.com parser (GH-168). [thanks @bramp]
 
 - NEW: Added full whois.sx parser (GH-170).
 
-- NEW: whois.ua parser is now a full parser (GH-169). [Thanks @Uko]
+- NEW: whois.ua parser is now a full parser (GH-169). [thanks @Uko]
 
 
-#### Release 2.6.1
+## Release 2.6.1
 
 - Reverted partial commit about .SX definitions included in v2.6.0 by mistake.
 
@@ -732,29 +867,29 @@
 
 - NEW: Added full whois.educause.edu parser.
 
-- NEW: Implement registrar property for CoCCA (GH-165). [Thanks @sherwind]
+- NEW: Implement registrar property for CoCCA (GH-165). [thanks @sherwind]
 
 - CHANGED: whois.nic.uk changed response format.
 
-- CHANGED: whois.nic.gl now inherits from CoCCA and learns new properties (GH-166). [Thanks @sherwind]
+- CHANGED: whois.nic.gl now inherits from CoCCA and learns new properties (GH-166). [thanks @sherwind]
 
 - CHANGED: Deprecate SuperStruct initialization with list of params.
 
 - FIXED: whois.hkirc.hk parser crashes when expiration date is "null".
 
-- FIXED: whois.na-nic.com.na parser fails to support 'Delegate' status (GH-159). [Thanks @sherwind]
+- FIXED: whois.na-nic.com.na parser fails to support 'Delegate' status (GH-159). [thanks @sherwind]
 
-- FIXED: whois.rnids.rs parser crashes when domain is private (GH-163). [Thanks @sherwind]
+- FIXED: whois.rnids.rs parser crashes when domain is private (GH-163). [thanks @sherwind]
 
-- FIXED: whois.rnids.rs parser not to split nameserver name at the hypen (GH-164). [Thanks @sherwind]
+- FIXED: whois.rnids.rs parser not to split nameserver name at the hypen (GH-164). [thanks @sherwind]
 
 - FIXED: whois.co.ug parser fails to support 'Unconfirmed' status.
 
-- FIXED: whois.cctld.uz parser crashes when expiration date is dash (GH-161). [Thanks @sherwind]
+- FIXED: whois.cctld.uz parser crashes when expiration date is dash (GH-161). [thanks @sherwind]
 
-- FIXED: whois.cctld.uz parser fails to support 'RESERVED' status (GH-162). [Thanks @sherwind]
+- FIXED: whois.cctld.uz parser fails to support 'RESERVED' status (GH-162). [thanks @sherwind]
 
-- FIXED: whois.tznic.or.tz parser fails to support 'Expired' status (GH-160). [Thanks @sherwind]
+- FIXED: whois.tznic.or.tz parser fails to support 'Expired' status (GH-160). [thanks @sherwind]
 
 
 ## Release 2.5.1
@@ -778,7 +913,7 @@
 
 - NEW: Added full whois.audns.net.au parser.
 
-- NEW: Added full whois.cctld.by parser (GH-154). [Thanks @kliuchnikau]
+- NEW: Added full whois.cctld.by parser (GH-154). [thanks @kliuchnikau]
 
 - NEW: Added full whois.domainregistry.ie parser.
 
@@ -931,9 +1066,9 @@
 
 - NEW: whois.nic.xxs parser now recognizes reserved domains.
 
-- NEW: whois.nic.uk parser now recognizes throttled responses (GH-118). [Thanks @semaperepelitsa]
+- NEW: whois.nic.uk parser now recognizes throttled responses (GH-118). [thanks @semaperepelitsa]
 
-- NEW: whois.nic.uk parser now extracts registrant_contacts (GH-118). [Thanks @semaperepelitsa]
+- NEW: whois.nic.uk parser now extracts registrant_contacts (GH-118). [thanks @semaperepelitsa]
 
 - FIXED: whois.nic.it parser doesn't correctly understand reserved domains.
 
@@ -978,7 +1113,7 @@
     - whois.nic.xx
     - whois.afilias.info
     - whois.registry.qa (GH-114)
-    - whois.godaddy.com (GH-105) [Thanks @pmyteh]
+    - whois.godaddy.com (GH-105) [thanks @pmyteh]
 
 - CHANGED: use the first public .XXX domain to test the whois.nic.xx response format.
 
@@ -1055,7 +1190,7 @@
   when the response from the Verisign database doesn't contain a
   referral (GH-103)
 
-- FIXED: whois.eu parser changed the format of the nameserver property (GH-99). [Thanks @armins]
+- FIXED: whois.eu parser changed the format of the nameserver property (GH-99). [thanks @armins]
 
 - FIXED: whois.nic.uk parser should return `:invalid' status when the domain is invalid.
 
@@ -1091,7 +1226,7 @@
 
 ## Release 2.0.2
 
-- CHANGED: whois.ripn.net now returns an array of contacts, one for each email (GH-89). [Thanks @semaperepelitsa]
+- CHANGED: whois.ripn.net now returns an array of contacts, one for each email (GH-89). [thanks @semaperepelitsa]
 
 - FIXED: whois.nic.it parser must support UNASSIGNABLE status.
 
@@ -1158,9 +1293,9 @@
 
 - NEW: Extracted Whois::Answer::Parser::Features and Extracted Whois::Answer::Parser::Scanners::Base.
 
-- NEW: whois.nic.uk now supports #registrar (GH-81, GH-82). [Thanks @geoffgarside]
+- NEW: whois.nic.uk now supports #registrar (GH-81, GH-82). [thanks @geoffgarside]
 
-- NEW: Added simple whois.markmonitor.net parser (GH-83). [Thanks @semaperepelitsa]
+- NEW: Added simple whois.markmonitor.net parser (GH-83). [thanks @semaperepelitsa]
 
 - CHANGED: Renamed whois.centralnic.net to whois.centralnic.com (GH-28).
 
@@ -1984,7 +2119,7 @@ WARNING: Whois >= 1.5.0 requires Ruby 1.8.7 or newer.
 
 - NEW: Simple .wf, .yt TLD parser (whois.nic.fr).
 
-- NEW: Simple .dk TLD parser [Thanks Mikkel Kristensen]
+- NEW: Simple .dk TLD parser [thanks Mikkel Kristensen]
 
 - NEW: Simple .uk TLD parser (whois.nic.uk).
 
@@ -2118,7 +2253,7 @@ WARNING: Whois >= 1.5.0 requires Ruby 1.8.7 or newer.
 
 ## Release 0.8.1
 
-- FIXED: Updated the whois.denic.de parser to the new format (REDMINE-314). [Thanks David Krentzlin]
+- FIXED: Updated the whois.denic.de parser to the new format (REDMINE-314). [thanks David Krentzlin]
 
 - FIXED: In case of thin server the client should select the closest whois server match (closes REDMINE-264)
 

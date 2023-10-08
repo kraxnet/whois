@@ -1,9 +1,11 @@
+# frozen_string_literal: true
+
 #--
 # Ruby Whois
 #
 # An intelligent pure Ruby WHOIS client and parser.
 #
-# Copyright (c) 2009-2015 Simone Carletti <weppos@weppos.net>
+# Copyright (c) 2009-2022 Simone Carletti <weppos@weppos.net>
 #++
 
 
@@ -29,7 +31,7 @@ module Whois
           response = query_the_socket(string, host)
           buffer_append response, host
 
-          if options[:referral] != false && referral = extract_referral(response)
+          if options[:referral] != false && (referral = extract_referral(response))
             response = query_the_socket(string, referral)
             buffer_append(response, referral)
           end
@@ -39,9 +41,10 @@ module Whois
         private
 
         def extract_referral(response)
-          if response =~ /Domain Name:/
-            response.slice(/Whois Server:(\S+)/, 1)
-          end
+          return unless (match = response.match(/Registrar WHOIS Server:(.+?)$/))
+
+          server = match[match.size - 1].strip
+          server.empty? ? nil : server
         end
 
       end

@@ -1,24 +1,25 @@
+# frozen_string_literal: true
+
 require 'spec_helper'
 
 describe Whois::Client do
-
   describe "#initialize" do
     it "accepts a zero parameters" do
-      expect { described_class.new }.to_not raise_error
+      expect { described_class.new }.not_to raise_error
     end
 
     it "accepts a settings parameter" do
-      expect { described_class.new({ :foo => "bar" }) }.to_not raise_error
+      expect { described_class.new({ foo: "bar" }) }.not_to raise_error
     end
 
 
     it "accepts a timeout setting with a value in seconds" do
-      client = described_class.new(:timeout => 100)
+      client = described_class.new(timeout: 100)
       expect(client.timeout).to eq(100)
     end
 
     it "accepts a timeout setting with a nil value" do
-      client = described_class.new(:timeout => nil)
+      client = described_class.new(timeout: nil)
       expect(client.timeout).to be_nil
     end
 
@@ -35,8 +36,8 @@ describe Whois::Client do
     end
 
     it "sets settings to given argument, except timeout" do
-      client = described_class.new(:timeout => nil, :foo => "bar")
-      expect(client.settings).to eq({ :foo => "bar" })
+      client = described_class.new(timeout: nil, foo: "bar")
+      expect(client.settings).to eq({ foo: "bar" })
     end
   end
 
@@ -49,17 +50,17 @@ describe Whois::Client do
         end
       end
 
-      server = Whois::Server::Adapters::Base.new(:tld, ".test", "whois.test")
-      server.expects(:lookup).with("example.test")
-      Whois::Server.expects(:guess).with("example.test").returns(server)
+      server = Whois::Server::Adapters::Base.new(:tld, "test", "whois.test")
+      expect(server).to receive(:lookup).with("example.test")
+      expect(Whois::Server).to receive(:guess).with("example.test").and_return(server)
 
       described_class.new.lookup(query)
     end
 
     it "converts the argument to downcase" do
-      server = Whois::Server::Adapters::Base.new(:tld, ".test", "whois.test")
-      server.expects(:lookup).with("example.test")
-      Whois::Server.expects(:guess).with("example.test").returns(server)
+      server = Whois::Server::Adapters::Base.new(:tld, "test", "whois.test")
+      expect(server).to receive(:lookup).with("example.test")
+      expect(Whois::Server).to receive(:guess).with("example.test").and_return(server)
 
       described_class.new.lookup("Example.TEST")
     end
@@ -71,7 +72,7 @@ describe Whois::Client do
     end
 
     it "works with domain with no whois" do
-      Whois::Server.define(:tld, ".nowhois", nil, :adapter => Whois::Server::Adapters::None)
+      Whois::Server.define(:tld, "nowhois", nil, adapter: Whois::Server::Adapters::None)
 
       expect {
         described_class.new.lookup("domain.nowhois")
@@ -79,7 +80,7 @@ describe Whois::Client do
     end
 
     it "works with domain with web whois" do
-      Whois::Server.define(:tld, ".webwhois", nil, :adapter => Whois::Server::Adapters::Web, :url => "http://www.example.com/")
+      Whois::Server.define(:tld, "webwhois", nil, adapter: Whois::Server::Adapters::Web, url: "http://www.example.com/")
 
       expect {
         described_class.new.lookup("domain.webwhois")
@@ -92,9 +93,9 @@ describe Whois::Client do
           sleep(2)
         end
       end
-      Whois::Server.expects(:guess).returns(adapter.new(:tld, ".test", "whois.test"))
+      expect(Whois::Server).to receive(:guess).and_return(adapter.new(:tld, "test", "whois.test"))
 
-      client = described_class.new(:timeout => 1)
+      client = described_class.new(timeout: 1)
       expect {
         client.lookup("example.test")
       }.to raise_error(Timeout::Error)
@@ -106,12 +107,12 @@ describe Whois::Client do
           sleep(1)
         end
       end
-      Whois::Server.expects(:guess).returns(adapter.new(:tld, ".test", "whois.test"))
+      expect(Whois::Server).to receive(:guess).and_return(adapter.new(:tld, "test", "whois.test"))
 
-      client = described_class.new(:timeout => 5)
+      client = described_class.new(timeout: 5)
       expect {
         client.lookup("example.test")
-      }.to_not raise_error
+      }.not_to raise_error
     end
 
     it "supports unlimited timeout" do
@@ -120,14 +121,13 @@ describe Whois::Client do
           sleep(1)
         end
       end
-      Whois::Server.expects(:guess).returns(adapter.new(:tld, ".test", "whois.test"))
+      expect(Whois::Server).to receive(:guess).and_return(adapter.new(:tld, "test", "whois.test"))
 
       client = described_class.new.tap { |c| c.timeout = nil }
       expect {
         client.lookup("example.test")
-      }.to_not raise_error
+      }.not_to raise_error
     end
-
   end
 
   # FIXME: use RSpec metadata
@@ -140,5 +140,4 @@ describe Whois::Client do
       end
     end
   end
-
 end
