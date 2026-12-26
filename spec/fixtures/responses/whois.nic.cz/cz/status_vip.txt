@@ -1,0 +1,61 @@
+
+domain:       t-mobile.cz
+registrant:   C14397111-CZ
+admin-c:      C14397111-CZ
+nsset:        7BA9EB5FDF1D3AF8
+keyset:       AUTO-U2XPSZRFMLQEUDFR0R0PEOV8J
+registrar:    REG-CORE
+status:       VIP domain
+registered:   15.02.2001 14:21:00
+changed:      22.05.2024 09:08:31
+expire:       21.02.2027
+
+contact:      C14397111-CZ
+org:          Deutsche Telekom AG
+name:         Domain Admin
+address:      Friedrich-Ebert-Allee 140
+address:      Bonn
+address:      53113
+address:      Nordrhein-Westfalen
+address:      DE
+registrar:    REG-CORE
+created:      03.07.2019 13:26:10
+changed:      28.10.2024 09:42:35
+
+nsset:        7BA9EB5FDF1D3AF8
+nserver:      tmobile1.ns.nic.cz 
+nserver:      tmobile2.ns.nic.cz 
+tech-c:       C14804859-CZ
+registrar:    REG-CORE
+created:      16.05.2024 14:27:31
+changed:      11.12.2024 10:44:08
+
+contact:      C14804859-CZ
+org:          T-Mobile Czech Republic  a.s.
+name:         Ales Rygl
+address:      Tomickova 2144
+address:      Praha 4
+address:      CZ149 00
+address:      Tschechien
+address:      CZ
+registrar:    REG-CORE
+created:      10.03.2022 14:52:40
+
+keyset:       AUTO-U2XPSZRFMLQEUDFR0R0PEOV8J
+dnskey:       257 3 13 7skLa579NoUn04fZNxjfGjjq3LpLLFEcLoOaEjdaUx4gQV0g2MC2YGWlM+4+P3HqE3+e4LHGVyno53W06KoI/Q==
+tech-c:       CZNIC-AKM
+registrar:    REG-CZNIC
+created:      12.04.2022 15:05:04
+changed:      10.11.2026 22:09:37
+
+contact:      CZNIC-AKM
+org:          CZ.NIC, z.s.p.o.
+name:         CZ.NIC, z.s.p.o.
+address:      Milesovska 1136/5
+address:      Praha 3
+address:      13000
+address:      CZ
+registrar:    REG-CZNIC
+created:      12.08.2024 15:02:38
+
+

@@ -77,6 +77,8 @@ module Whois
                 :update_forbidden
               when "administratively blocked"
                 :server_administratively_blocked
+              when "vip domain"
+                :vip
               else
                 Whois.bug!(ParserError, "Unknown status `#{line}'.")
             end
