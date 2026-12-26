@@ -1,0 +1,60 @@
+Domain:                       ca-indosuez.sk
+Created:                      2024-06-11
+Valid Until:                  2027-06-11
+Updated:                      2026-06-09
+Domain Status:                clientTransferProhibited, clientUpdateProhibited, clientDeleteProhibited
+Nameserver:                   ramses.credit-agricole.fr
+Nameserver:                   chenar.credit-agricole.fr
+
+Domain registrant:            NMS509108
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Email:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 FR
+Authorised Registrar:         NAME-0005
+Created:                      2024-06-11
+Updated:                      2024-06-11
+
+Registrar:                    NAME-0005
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Email:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 FR
+Created:                      2017-10-12
+Updated:                      2026-12-15
+
+Administrative Contact:       NMS509109
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Email:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 FR
+Created:                      2024-06-11
+Updated:                      2024-06-11
+
+Technical Contact:            NMS338698
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Email:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 FR
+Created:                      2018-01-24
+Updated:                      2025-07-30

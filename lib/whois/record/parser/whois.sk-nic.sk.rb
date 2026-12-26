@@ -20,30 +20,17 @@ module Whois
 
         property_not_supported :domain_id
 
+        # "Domain Status" replaced "EPP Status" in 2024
         property_supported :status do
-          if content_for_scanner =~ /^EPP Status:\s+(.+)\n/
+          if content_for_scanner =~ /^(?:Domain|EPP) Status:\s+(.+)$/
             statuses = $1.downcase.split(",").collect { |s| s.strip }
-            if statuses.include?("ok")
-              return :registered
-            elsif statuses.include?("redemptionperiod")
-              return :expired
-            elsif statuses.include?("clientrenewprohibited")
-              return :registered
-            elsif statuses.include?("clientdeleteprohibited")
-              return :registered
-            elsif statuses.include?("clientupdateprohibited")
-              return :registered
-            elsif statuses.include?("clienttransferprohibited")
-              return :registered
-            elsif statuses.include?("clienthold")
-              return :registered
-            elsif statuses.include?("inactive")
-              return :registered
+            if (statuses & %w(redemptionperiod pendingdelete)).any?
+              :expired
             else
-              Whois.bug!(ParserError, "Unknown status `#{$1}'.")
+              :registered
             end
           else
-            return :available
+            :available
           end
         end
 
@@ -94,7 +81,11 @@ module Whois
         end
 
         property_supported :registrant_contacts do
-          build_contact(node("Registrant"), Whois::Record::Contact::TYPE_REGISTRANT)
+          if node?("Holder")
+            build_contact_from_node("Holder", Whois::Record::Contact::TYPE_REGISTRANT)
+          else
+            build_contact(node("Registrant"), Whois::Record::Contact::TYPE_REGISTRANT)
+          end
         end
 
         property_supported :admin_contacts do
@@ -111,7 +102,11 @@ module Whois
         private
 
         def build_contact(element, type)
-          node("Contact-#{element}") do |hash|
+          build_contact_from_node("Contact-#{element}", type)
+        end
+
+        def build_contact_from_node(name, type)
+          node(name) do |hash|
             Record::Contact.new(
               :id           => hash["Contact"] || hash["Registrar"],
               :type         => type,

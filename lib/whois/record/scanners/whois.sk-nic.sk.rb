@@ -23,7 +23,7 @@ module Whois
         end
 
         tokenizer :scan_section do
-          if @input.match?(/^(Domain|Registrar|Contact):\s+(.+?)\n/)
+          if @input.match?(/^(Domain registrant|Domain|Registrar|Contact|Administrative Contact|Technical Contact):\s+(.+?)\n/)
             @tmp["_section"] = "#{@input[1]}"
             while scan_keyvalue
             end
@@ -36,7 +36,23 @@ module Whois
             key, value = @input[1].strip, @input[2].strip
             if @tmp['_section'] == "Domain"
               target = @ast
+            elsif @tmp['_section'] == "Domain registrant"
+              # new format: the holder is described in its own block
+              target = @ast["Holder"] ||= {}
+              if key == "Domain registrant"
+                @ast["Registrant"] = value
+                key = "Contact"
+              end
+            elsif ["Administrative Contact","Technical Contact"].include?(@tmp['_section'])
+              # new format: header of a contact block
+              @ast[key == "Administrative Contact" ? "Admin Contact" : "Tech Contact"] ||= value
+              # the same handle may already be described as the registrar
+              @tmp['_section'] = @ast["Contact-#{value}"] ? "_duplicate" : "Contact-#{value}"
+              target = @ast[@tmp['_section']] ||= {}
+              key = "Contact"
             elsif ["Registrar","Contact"].include?(@tmp['_section'])
+              # new format: the registrar is not listed in the Domain block
+              @ast["Registrar"] ||= value if key == "Registrar"
               if ["Registrar","Contact"].include?(key)
                 @tmp['_section'] = "Contact-#{value}"
               end

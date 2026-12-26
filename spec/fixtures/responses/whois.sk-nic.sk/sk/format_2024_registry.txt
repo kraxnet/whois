@@ -1,0 +1,35 @@
+Domain:                       sk-nic.sk
+Created:                      2003-06-10
+Valid Until:                  2027-06-10
+Updated:                      2026-06-04
+Domain Status:                serverRenewProhibited, serverUpdateProhibited, serverDeleteProhibited, serverTransferProhibited
+Nameserver:                   e.tld.sk
+Nameserver:                   f.tld.sk
+Nameserver:                   g.tld.sk
+Nameserver:                   h.tld.sk
+
+Domain registrant:            EURO-0001
+Name:                         SK-NIC, a.s.
+Organization:                 SK-NIC, a.s.
+Organization ID:              35698446
+Phone:                        +421.235035030
+Email:                        hostmaster@sk-nic.sk
+Street:                       Námestie SNP 14
+City:                         Bratislava
+Postal Code:                  81106
+Country Code:                 SK
+Created:                      2017-09-01
+Updated:                      2026-04-27
+
+Registrar:                    EURO-0001
+Name:                         SK-NIC, a.s.
+Organization:                 SK-NIC, a.s.
+Organization ID:              35698446
+Phone:                        +421.235035030
+Email:                        hostmaster@sk-nic.sk
+Street:                       Námestie SNP 14
+City:                         Bratislava
+Postal Code:                  81106
+Country Code:                 SK
+Created:                      2017-09-01
+Updated:                      2026-04-27

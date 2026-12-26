@@ -1,0 +1,48 @@
+Domain:                       pokec.sk
+Created:                      2003-06-05
+Valid Until:                  2027-06-05
+Updated:                      2026-06-20
+Domain Status:                clientTransferProhibited
+Nameserver:                   ns.rintech.sk
+Nameserver:                   ns.rintech.eu
+Nameserver:                   ns.rintech.net
+Nameserver:                   ns2.rintech.eu
+DNSSEC:                       Yes
+
+Domain registrant:            RASC-0001
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 SK
+Authorised Registrar:         RING-0002
+Created:                      2021-07-21
+Updated:                      2025-04-11
+
+Registrar:                    RING-0002
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Email:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 SK
+Created:                      2021-07-16
+Updated:                      2026-12-16
+
+Technical Contact:            RASM-0001
+Name:                         Example
+Organization:                 Example
+Organization ID:              Example
+Phone:                        Example
+Street:                       Example
+City:                         Example
+Postal Code:                  Example
+Country Code:                 SK
+Created:                      2021-07-21
+Updated:                      2025-04-11
